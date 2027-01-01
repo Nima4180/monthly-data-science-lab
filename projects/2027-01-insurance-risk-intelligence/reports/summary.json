@@ -1,0 +1,65 @@
+{
+  "data": "generated fictional claims (2025 simulation)",
+  "seed": 20270101,
+  "quality": {
+    "raw": 14515,
+    "distinct": 14400,
+    "eligible": 14220,
+    "exact_duplicates": 115,
+    "excluded_invalid_or_conflicting": 180
+  },
+  "splits": {
+    "train": {
+      "n": 7105,
+      "positive": 1147,
+      "months": [
+        1,
+        6
+      ]
+    },
+    "validation": {
+      "n": 2374,
+      "positive": 389,
+      "months": [
+        7,
+        8
+      ]
+    },
+    "holdout": {
+      "n": 2368,
+      "positive": 389,
+      "months": [
+        9,
+        10
+      ]
+    },
+    "stress": {
+      "n": 2373,
+      "positive": 574,
+      "months": [
+        11,
+        12
+      ]
+    }
+  },
+  "validation_ap": {
+    "rules": 0.3731149101315648,
+    "isolation_forest": 0.3570095568061282,
+    "logistic": 0.49787918224987954,
+    "gradient_boosting": 0.4820669813002252
+  },
+  "selected": "logistic",
+  "frozen_threshold": 0.3806058112405018,
+  "holdout_ap_delta_vs_rules_cluster_bootstrap_95pct": [
+    0.1347323451424985,
+    0.19656511108917188
+  ],
+  "bootstrap_replicates": 200,
+  "review_budget": 0.1,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0"
+  }
+}
