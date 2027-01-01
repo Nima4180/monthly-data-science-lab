@@ -1,0 +1,7 @@
+feature,mean_ap_drop,std_ap_drop
+document_gaps,0.11327438,0.01484761
+prior_corrections,0.10466196,0.00997601
+log_amount,0.03584823,0.00438355
+submission_lag,0.02612921,0.00665472
+prior_claims_30d,0.02347703,0.00751547
+service_units,0.00758074,0.00206198

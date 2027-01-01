@@ -8,7 +8,7 @@ A living portfolio of practical, reproducible data science studies. This reposit
 |---|---|---|
 | [Retail Demand Forecasting](https://github.com/Nima4180/retail-demand-forecasting) | Published companion project | Time series, model comparison, backtesting |
 | [Customer Intelligence](https://github.com/Nima4180/customer-intelligence) | Published companion project | SQL, clustering, cohort analysis |
-| January 2027 study | Planned | Topic selected based on timely data science practice and a credible open dataset |
+| [Insurance Risk Intelligence](projects/2027-01-insurance-risk-intelligence/) | January 2027 study | SQL quality checks, risk ranking, temporal evaluation, calibration, drift and responsible AI (synthetic data) |
 
 Monthly studies will be organized into named project folders with a README, documented inputs, implementation, actual evaluation outputs and tests. New work is submitted in a reviewable pull request before merging.
 
